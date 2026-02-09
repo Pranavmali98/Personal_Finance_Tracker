@@ -1,0 +1,20 @@
+[
+    {
+        "date": "2026-01-11",
+        "amount": 2500.0,
+        "category": "travel",
+        "description": "Daily Travel Expense"
+    },
+    {
+        "date": "2025-10-31",
+        "amount": 4010.0,
+        "category": "grocery",
+        "description": "Monthly Expense"
+    },
+    {
+        "date": "2025-12-21",
+        "amount": 3220.0,
+        "category": "renovation",
+        "description": "House Renovation"
+    }
+]
